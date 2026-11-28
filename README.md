@@ -1,5 +1,4 @@
-﻿
-DS.Iridium9603.Uxs.Control README
+﻿DS.Iridium9603.Uxs.Control README
 =================================
 
 Overview
@@ -9,8 +8,8 @@ DS.Iridium9603.Uxs.Control is a custom Comm Link integration for
 QGroundControl that provides bidirectional MAVLink communication with
 DS.Iridium9603.Uxs.Vehicle over an Iridium Short Burst Data (SBD) link.
 
-DS.Iridium9603.Uxs.Control enables QGroundControl to transmit commands to
-ArduPilot and receive HIGH_LATENCY2 messages using RockBLOCK9603-to-RockBLOCK9603
+DS.Iridium9603.Uxs.Control enables bidirectional MAVLink communication
+between QGroundControl and ArduPilot using RockBLOCK9603-to-RockBLOCK9603
 direct messaging.
 
 -------------------------------------------------------------------------------
@@ -18,9 +17,11 @@ direct messaging.
 Features
 --------
 
-- Custom QGroundControl Comm link.
+- Custom QGroundControl Comm Link integration.
 - Bidirectional MAVLink communication.
-- Iridium SBD satellite communication.
+- Iridium Short Burst Data (SBD) communication.
+- MAVLink message and command filtering.
+- Message transfer status reporting.
 
 -------------------------------------------------------------------------------
 
@@ -70,9 +71,8 @@ Communication Flow
           v
     ArduPilot
 
-Communication is bidirectional. MAVLink commands are transmitted from
-QGroundControl to ArduPilot, while ArduPilot sends HIGH_LATENCY2 messages
-to QGroundControl at a configured interval.
+Communication is bidirectional. QGroundControl sends MAVLink commands
+to ArduPilot, while ArduPilot transmits MAVLink messages to QGroundControl.
 
 -------------------------------------------------------------------------------
 
