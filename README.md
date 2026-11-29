@@ -6,7 +6,7 @@ Overview
 
 DS.Iridium9603.Uxs.Control is a custom Comm Link integration for
 QGroundControl that provides bidirectional MAVLink communication with
-DS.Iridium9603.Uxs.Vehicle over an Iridium Short Burst Data (SBD) link.
+DS.Iridium9603.Uxs.Vehicle over an Iridium Short Burst Data (SBD) datalink.
 
 DS.Iridium9603.Uxs.Control enables bidirectional MAVLink communication
 between QGroundControl and ArduPilot using RockBLOCK9603-to-RockBLOCK9603
